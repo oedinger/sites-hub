@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>האתרים שלי</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#23232e; --bg2:#1e1e28; --panel:#2e2e3a; --panel2:#33333f;
+  --line:#3a3a48; --line2:#4a4a58;
+  --tx:#f5f5f7; --tx2:#c5c5d0; --tx3:#9ca3af;
+  --acc:#5ea0f7; --acc2:#7db4f9;
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--tx);
+  font-family:'Heebo',system-ui,-apple-system,'Segoe UI',sans-serif;
+  min-height:100vh;
+}
+.wrap{max-width:880px;margin:0 auto;padding:40px 20px 60px}
+header{text-align:center;margin-bottom:36px}
+h1{font-size:32px;font-weight:800;margin:0 0 6px}
+.sub{color:var(--tx3);font-size:15px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:640px){.grid{grid-template-columns:1fr}}
+.card{
+  display:block;background:var(--panel);border:1px solid var(--line);
+  border-radius:14px;padding:22px;text-decoration:none;color:var(--tx);
+  transition:border-color .15s, transform .15s;
+}
+a.card:hover{border-color:var(--acc);transform:translateY(-2px)}
+.card .ico{font-size:30px;margin-bottom:10px}
+.card h2{font-size:19px;font-weight:700;margin:0 0 4px}
+.card p{color:var(--tx2);font-size:14px;margin:0 0 12px;line-height:1.5}
+.card .url{color:var(--acc2);font-size:13px;direction:ltr;text-align:right}
+.card.muted{opacity:.75}
+.card.muted .url{color:var(--tx3)}
+footer{text-align:center;color:var(--tx3);font-size:13px;margin-top:36px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>האתרים שלי</h1>
+    <div class="sub">כל האתרים במקום אחד</div>
+  </header>
+  <div class="grid">
+    <a class="card" href="https://portfolio.oedinger.stream/">
+      <div class="ico">📈</div>
+      <h2>תיק ההשקעות</h2>
+      <p>מצב התיק, פוזיציות, GARP ודוח יומי</p>
+      <div class="url">portfolio.oedinger.stream</div>
+    </a>
+    <a class="card" href="https://homework.oedinger.stream/">
+      <div class="ico">📚</div>
+      <h2>שיעורי בית</h2>
+      <p>מעקב שיעורי הבית של הילדים</p>
+      <div class="url">homework.oedinger.stream</div>
+    </a>
+    <a class="card" href="https://workout.oedinger.stream/">
+      <div class="ico">🏋️</div>
+      <h2>אימונים</h2>
+      <p>מעקב אימוני כוח — A ו־C</p>
+      <div class="url">workout.oedinger.stream</div>
+    </a>
+    <a class="card" href="https://hotels-d71.pages.dev/">
+      <div class="ico">🏨</div>
+      <h2>מלונות בחו״ל</h2>
+      <p>מלונות משפחתיים בחו״ל — ויליניה בסלובניה בראש</p>
+      <div class="url">hotels-d71.pages.dev</div>
+    </a>
+    <a class="card" href="https://homes.oedinger.stream/">
+      <div class="ico">🏡</div>
+      <h2>חיפוש דירות</h2>
+      <p>בתי קרקע ומגרשים ברעננה, הרצליה וכפר סבא — כרטיסים עם תמונות ומפה לכל עיר, סריקה יומית</p>
+      <div class="url">homes.oedinger.stream</div>
+    </a>
+    <a class="card" href="https://restaurants.oedinger.stream/">
+      <div class="ico">🍽️</div>
+      <h2>מסעדות מומלצות</h2>
+      <p>שבע מסעדות מומלצות — בל עמי בראש, עם סינון לפי סוג</p>
+      <div class="url">restaurants.oedinger.stream</div>
+    </a>
+    <a class="card" href="https://movies-3gc.pages.dev/">
+      <div class="ico">🎬</div>
+      <h2>סרטים לראות</h2>
+      <p>רשימת הסרטים — Highest 2 Lowest בראש, עם תקציר ואיפה רואים</p>
+      <div class="url">movies-3gc.pages.dev</div>
+    </a>
+    <div class="card muted">
+      <div class="ico">⚖️</div>
+      <h2>מעקב משקל</h2>
+      <p>גרף משקל יומי — נמצא באפליקציית Muse</p>
+      <div class="url">ב־Muse</div>
+    </div>
+    <a class="card" href="https://ha.oedinger.stream/">
+      <div class="ico">🏠</div>
+      <h2>הבית החכם</h2>
+      <p>Home Assistant — תריסים, דוד, שואב ומצלמות</p>
+      <div class="url">ha.oedinger.stream</div>
+    </a>
+  </div>
+  <footer>דף מרכזי לכל האתרים של אורן</footer>
+</div>
+</body>
+</html>
