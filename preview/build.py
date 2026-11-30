@@ -276,10 +276,10 @@ function applyTheme(mode) {
 function renderThemeButton() {
   var btn = document.getElementById("theme-toggle");
   var next = themeMode === "light" ? "dark" : themeMode === "dark" ? "system" : "light";
-  var label = themeMode === "light" ? "מצב כהה" : themeMode === "dark" ? "לפי המערכת" : "מצב בהיר";
+  var names = {light: "בהיר", dark: "כהה", system: "לפי המערכת"};
   btn.innerHTML = THEME_ICONS[themeMode];
-  btn.setAttribute("aria-label", "ערכת נושא: " + label + " — לחיצה מחליפה");
-  btn.setAttribute("title", "ערכת נושא: " + label);
+  btn.setAttribute("aria-label", "ערכת נושא: " + names[themeMode] + " — לחיצה מחליפה ל" + names[next]);
+  btn.setAttribute("title", "ערכת נושא: " + names[themeMode]);
   btn.dataset.next = next;
 }
 
@@ -376,7 +376,7 @@ render();
 </html>
 """
 
-theme_icons = {m: svg(m) for m in ("sun", "moon", "monitor")}
+theme_icons = {"light": svg("sun"), "dark": svg("moon"), "system": svg("monitor")}
 app_icons = {a["icon"]: svg(a["icon"]) for a in CATALOG}
 app_icons["arrow-up-left"] = svg("arrow-up-left")
 app_icons["star"] = svg("star")
